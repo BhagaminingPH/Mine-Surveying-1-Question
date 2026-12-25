@@ -99,7 +99,7 @@ const qaData = [
         `
     },
     {
-        question: `5. What is mine surveying? How is it different from surface surveying?`,
+        question: `5. What is mine surveying? How is it different from surface surveying?<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>Mine surveying is the surveying done on the surface and below ground in a mine to prepare mine plans and sections. It shows shafts, galleries, workings, goaf and mine boundaries. It helps in safe and correct mining.</p>
 
@@ -151,7 +151,7 @@ const qaData = [
     },
     
         {
-        question: `7. Write the duties and responsibilities of a mine surveyor.`,
+        question: `7. Write the duties and responsibilities of a mine surveyor.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><u><b>Duties and responsibilities:</b></u></p>
             <ol>
@@ -174,7 +174,7 @@ const qaData = [
         `
     },
     {
-        question: `8. What are the general requirements of plans and sections? Explain with scale, North direction, legend, title, etc.`,
+        question: `8. What are the general requirements of plans and sections? Explain with scale, North direction, legend, title, etc.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><u><b>General requirements:</b></u></p>
             <ol>
@@ -197,7 +197,7 @@ const qaData = [
         `
     },
     {
-        question: `9. Write the names and uses of different types of plans maintained in a mine.`,
+        question: `9. Write the names and uses of different types of plans maintained in a mine.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <ol>
                 <li><b>Surface plan:</b> Shows road, railway, river, building, power line, shaft opening, opencast working and other surface features. It is used for surface layout and protection of surface features.</li>
@@ -382,7 +382,7 @@ const qaData = [
         `
     },
     {
-        question: `16. What is ranging? Explain the methods of direct ranging and indirect ranging.`,
+        question: `16. What is ranging? Explain the methods of direct ranging and indirect ranging.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>Ranging is the process of fixing intermediate points in a straight line between two end stations, so that chaining is done in a straight line.</p>
 
@@ -571,7 +571,7 @@ const qaData = [
         `
     },
     {
-        question: `22. Explain the difference between cumulative error and compensating error, with examples.`,
+        question: `22. Explain the difference between cumulative error and compensating error, with examples.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b><u>Cumulative Error</u></b><br>
             1. It is also called systematic error.<br>
@@ -599,7 +599,7 @@ const qaData = [
         `
     },
     {
-        question: `23. What is slope correction? Write its formula and solve a numerical.`,
+        question: `23. What is slope correction? Write its formula and solve a numerical.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>Distance measured along sloping ground is always more than the horizontal distance. The amount subtracted from slope distance to get horizontal distance is called slope correction. It is always negative.</p>
 
@@ -631,7 +631,7 @@ const qaData = [
         `
     },
     {
-        question: `24. How is the true distance calculated when the length of the chain is incorrect? Write a numerical with the formula.`,
+        question: `24. How is the true distance calculated when the length of the chain is incorrect? Write a numerical with the formula.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>If chain is too long, it covers more ground in every chain length, so true distance is more than measured distance. If chain is too short, true distance is less than measured distance.</p>
 
@@ -689,7 +689,7 @@ const qaData = [
         `
     },
     {
-        question: `26. How is chaining done when chaining is obstructed but vision is clear? Explain with a diagram.`,
+        question: `26. How is chaining done when chaining is obstructed but vision is clear? Explain with a diagram.<span class="corner-blink">V.V.I</span>`,
         answer: `When chaining is obstructed but vision is clear, Reciprocal Ranging Method is used.<br>
 
             <b>Procedure:</b><br>
@@ -769,7 +769,7 @@ const qaData = [
       answer: ``,
     },
     {
-        question: `1. What is a bearing? Explain the difference between WCB and RB, along with conversion rules.`,
+        question: `1. What is a bearing? Explain the difference between WCB and RB, along with conversion rules.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>Bearing of a line is the horizontal angle between the reference meridian, generally north, and the survey line.</p>
 
@@ -854,7 +854,7 @@ const qaData = [
         `
     },
     {
-        question: `4. What is the relationship between Fore Bearing and Back Bearing? Explain with a numerical.`,
+        question: `4. What is the relationship between Fore Bearing and Back Bearing? Explain with a numerical.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>Bearing of a line in the direction of survey work is called fore bearing. Bearing of the same line in the opposite direction is called back bearing.</p>
             <p>Fore bearing and back bearing differ by exactly 180 degrees, if there is no local attraction.</p>
@@ -915,7 +915,7 @@ const qaData = [
         `
     },
     {
-        question: `6. Draw a neat sketch of a prismatic compass and describe its parts and functions.`,
+        question: `6. Draw a neat sketch of a prismatic compass and describe its parts and functions.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p><br>
             <img src="img/prismatic compass.jpg" width="300" height="300">
@@ -973,7 +973,7 @@ const qaData = [
         `
     },
     {
-        question: `8. What is local attraction? How is it detected and corrected? Explain with a numerical.`,
+        question: `8. What is local attraction? How is it detected and corrected? Explain with a numerical.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>Local attraction is the deflection of magnetic needle from magnetic meridian due to nearby iron, steel, electric wires, magnetic ore or other magnetic substances. Due to it, bearing observed at that station becomes wrong.</p>
 
@@ -1008,7 +1008,7 @@ const qaData = [
         `
     },
     {
-        question: `9. Explain the difference between an open traverse and a closed traverse. Where is each used?`,
+        question: `9. Explain the difference between an open traverse and a closed traverse. Where is each used?<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>Traverse is a series of connected survey lines whose lengths and directions are measured.</p>
 
@@ -1214,7 +1214,7 @@ const qaData = [
         `
     },
     {
-        question: `16. How are the temporary adjustments of a dumpy level performed? Write with steps.`,
+        question: `16. How are the temporary adjustments of a dumpy level performed? Write with steps.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>Temporary adjustments are done at every setup of instrument before taking readings. They are: setting up, levelling up and focusing.</p>
 
@@ -1299,7 +1299,7 @@ const qaData = [
         `
     },
     {
-        question: `19. Write the method of finding RL by the Plane of Collimation (H.I.) method, with a numerical.`,
+        question: `19. Write the method of finding RL by the Plane of Collimation (H.I.) method, with a numerical.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>In this method, height of instrument is found for every setup, and RL of every point is found from that H.I.</p>
 
@@ -1343,7 +1343,7 @@ const qaData = [
         `
     },
     {
-        question: `20. Write the method of finding RL by the Rise and Fall method, with a numerical.`,
+        question: `20. Write the method of finding RL by the Rise and Fall method, with a numerical.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>In this method, every staff reading is compared with previous staff reading of the same setup. Difference gives rise or fall of point.</p>
 
@@ -1386,7 +1386,7 @@ const qaData = [
         `
     },
     {
-        question: `21. Compare the Plane of Collimation method and the Rise and Fall method. Which one is more accurate and why? Write the arithmetical checks for both.`,
+        question: `21. Compare the Plane of Collimation method and the Rise and Fall method. Which one is more accurate and why? Write the arithmetical checks for both.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b><u>Plane of Collimation (H.I.) Method</u></b><br>
             1. H.I. is calculated for every setup.<br>
@@ -1457,7 +1457,7 @@ const qaData = [
         `
     },
         {
-        question: `23. Explain Fly Leveling, Check Leveling, Profile Leveling, and Cross Sectioning.`,
+        question: `23. Explain Fly Leveling, Check Leveling, Profile Leveling, and Cross Sectioning.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <ol>
                 <li><b>Fly Leveling:</b> It is differential leveling done quickly to transfer RL from one bench mark to another point or temporary bench mark. Only back sights and fore sights are taken, intermediate sights are not taken. It is used to connect bench mark with starting point of work.</li>
@@ -1725,7 +1725,7 @@ const qaData = [
     },
     
     {
-        question: `1. How is shaft depth measured? Write the different methods.`,
+        question: `1. How is shaft depth measured? Write the different methods.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>Shaft depth is the vertical distance from a fixed point at shaft collar or surface datum to shaft bottom, level or any underground point.</p>
 
@@ -1749,7 +1749,7 @@ const qaData = [
         `
     },
     {
-        question: `2. What is an underground bench mark? How is it established by levelling?`,
+        question: `2. What is an underground bench mark? How is it established by levelling?<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>Underground bench mark is a fixed point underground whose reduced level is known with respect to surface datum. It is generally fixed by a brass plug or steel pin cemented in wall near shaft inset or level. All underground levelling, gradient and drainage work is started from it.</p>
 
@@ -1830,7 +1830,7 @@ const qaData = [
         `
     },
     {
-        question: `5. How is the elevation of a point determined by trigonometrical levelling? Solve a numerical with the formula.`,
+        question: `5. How is the elevation of a point determined by trigonometrical levelling? Solve a numerical with the formula.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><u><b>Method:</b></u></p>
             <ol>
@@ -1945,7 +1945,7 @@ const qaData = [
         `
     },
     {
-        question: `9. Write the characteristics of contours.`,
+        question: `9. Write the characteristics of contours.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <br>
@@ -2138,7 +2138,7 @@ const qaData = [
         `
     },
         {
-        question: `15. How is reservoir capacity calculated? Explain the contour area method.`,
+        question: `15. How is reservoir capacity calculated? Explain the contour area method.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             
@@ -2224,7 +2224,7 @@ const qaData = [
         `
     },
     {
-        question: `17. How is the area of an irregular figure calculated using Simpson's Rule? Solve a numerical with the formula.`,
+        question: `17. How is the area of an irregular figure calculated using Simpson's Rule? Solve a numerical with the formula.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <img src="img/Simpson's Rule.jpg" width="320" height="290">
@@ -2259,7 +2259,7 @@ const qaData = [
         `
     },
     {
-        question: `18. Compare the Trapezoidal Rule and Simpson's Rule. When is each rule used?`,
+        question: `18. Compare the Trapezoidal Rule and Simpson's Rule. When is each rule used?<span class="corner-blink">V.V.I</span>`,
         answer: `
             <ol>
                 <li><b>Boundary assumption:</b> In trapezoidal rule boundary between ordinates is assumed straight. In Simpson's rule boundary is assumed parabolic arc.</li>
@@ -2315,7 +2315,7 @@ const qaData = [
         `
     },
     {
-        question: `20. How is volume calculated using the Prismoidal Rule? Solve a numerical with the formula.`,
+        question: `20. How is volume calculated using the Prismoidal Rule? Solve a numerical with the formula.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <img src="img/Prismoidal Rule.jpg" width="320" height="290">
@@ -2470,7 +2470,7 @@ const qaData = [
         `
     },
     {
-        question: `25. How is the area of an irregular figure calculated using a planimeter? Explain the formula.`,
+        question: `25. How is the area of an irregular figure calculated using a planimeter? Explain the formula.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <img src="img/planimeter.jpg" width="320" height="280"><br>
